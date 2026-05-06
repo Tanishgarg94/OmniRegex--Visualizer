@@ -1,4 +1,4 @@
-# Regex Matcher Pro
+# OmniRegex Visualizer
 
 An interactive, visually rich web app that implements regular expression matching with **`+` (one or more)**, step-by-step DP simulation, match history, and pattern validation — built with vanilla HTML/CSS/JS.
 
