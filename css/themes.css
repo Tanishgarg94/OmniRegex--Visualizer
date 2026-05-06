@@ -1,0 +1,97 @@
+/* =========================================================
+   themes.css — CSS custom properties for dark / light mode
+   ========================================================= */
+
+:root {
+  /* ── Dark theme (default) ── */
+  --bg-primary:        #050A15;
+  --bg-secondary:      #0A1121;
+  --bg-tertiary:       #101A30;
+  --bg-card:           rgba(10, 17, 33, 0.85);
+  --bg-glass:          rgba(255, 255, 255, 0.04);
+  --bg-glass-hover:    rgba(255, 255, 255, 0.08);
+  --bg-input:          rgba(255, 255, 255, 0.05);
+
+  --border-subtle:     rgba(255, 255, 255, 0.08);
+  --border-default:    rgba(255, 255, 255, 0.12);
+  --border-accent:     rgba(0, 229, 255, 0.5);
+
+  --text-primary:      #F0F6FC;
+  --text-secondary:    #8B949E;
+  --text-muted:        #484F58;
+  --text-inverse:      #050A15;
+
+  --accent-purple:     #00E5FF;
+  --accent-purple-bright: #00BFFF;
+  --accent-purple-dim: rgba(0, 229, 255, 0.15);
+  --accent-purple-glow: rgba(0, 229, 255, 0.4);
+
+  --color-true:        #10B981;
+  --color-true-dim:    rgba(16, 185, 129, 0.15);
+  --color-true-glow:   rgba(16, 185, 129, 0.4);
+
+  --color-false:       #EF4444;
+  --color-false-dim:   rgba(239, 68, 68, 0.15);
+  --color-false-glow:  rgba(239, 68, 68, 0.4);
+
+  --color-invalid:     #F59E0B;
+  --color-invalid-dim: rgba(245, 158, 11, 0.15);
+  --color-invalid-glow: rgba(245, 158, 11, 0.4);
+
+  --shadow-sm:         0 1px 3px rgba(0,0,0,0.4);
+  --shadow-md:         0 4px 16px rgba(0,0,0,0.5);
+  --shadow-lg:         0 8px 32px rgba(0,0,0,0.6);
+  --shadow-glow-purple: 0 0 30px rgba(0,229,255,0.3);
+
+  --scrollbar-thumb:   rgba(0, 229, 255, 0.4);
+  --scrollbar-track:   rgba(255,255,255,0.04);
+
+  --dp-cell-true:      rgba(16, 185, 129, 0.25);
+  --dp-cell-false:     rgba(239, 68, 68, 0.1);
+  --dp-cell-active-bg: rgba(0, 229, 255, 0.5);
+  --dp-cell-active-border: #00E5FF;
+  --dp-header-bg:      rgba(0, 229, 255, 0.12);
+}
+
+/* ── Light theme ── */
+[data-theme="light"] {
+  --bg-primary:        #F0F8FF;
+  --bg-secondary:      #FFFFFF;
+  --bg-tertiary:       #E6F2FF;
+  --bg-card:           rgba(255, 255, 255, 0.95);
+  --bg-glass:          rgba(0, 0, 0, 0.03);
+  --bg-glass-hover:    rgba(0, 0, 0, 0.06);
+  --bg-input:          rgba(0, 0, 0, 0.04);
+
+  --border-subtle:     rgba(0, 0, 0, 0.06);
+  --border-default:    rgba(0, 0, 0, 0.12);
+  --border-accent:     rgba(0, 229, 255, 0.4);
+
+  --text-primary:      #050A15;
+  --text-secondary:    #57606A;
+  --text-muted:        #8C959F;
+  --text-inverse:      #F0F6FC;
+
+  --accent-purple-dim: rgba(0, 229, 255, 0.08);
+  --accent-purple-glow: rgba(0, 229, 255, 0.25);
+
+  --color-true-dim:    rgba(16, 185, 129, 0.1);
+  --color-true-glow:   rgba(16, 185, 129, 0.3);
+  --color-false-dim:   rgba(239, 68, 68, 0.1);
+  --color-false-glow:  rgba(239, 68, 68, 0.3);
+  --color-invalid-dim: rgba(245, 158, 11, 0.1);
+  --color-invalid-glow: rgba(245, 158, 11, 0.3);
+
+  --shadow-sm:         0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md:         0 4px 16px rgba(0,0,0,0.1);
+  --shadow-lg:         0 8px 32px rgba(0,0,0,0.15);
+  --shadow-glow-purple: 0 0 30px rgba(0,229,255,0.15);
+
+  --scrollbar-thumb:   rgba(0, 229, 255, 0.3);
+  --scrollbar-track:   rgba(0,0,0,0.06);
+
+  --dp-cell-true:      rgba(16, 185, 129, 0.18);
+  --dp-cell-false:     rgba(239, 68, 68, 0.07);
+  --dp-cell-active-bg: rgba(0, 229, 255, 0.3);
+  --dp-header-bg:      rgba(0, 229, 255, 0.08);
+}
